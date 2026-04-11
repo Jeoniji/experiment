@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment Redirect</title>
+</head>
+<body>
+
+<script>
+  const rand = Math.random();
+
+  if (rand < 0.5) {
+    window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSfFwyPdV80T_UpujLSOUIcoVjQwNmQrxpLs3qeJQIM2lTv52Q/viewform?usp=header";
+  } else {
+    window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSfBhSCkXFLgQLsUkqNPsSkOumKG_BxKznWuM6tAoBhQih34gA/viewform?usp=header";
+  }
+</script>
+
+</body>
+</html>
